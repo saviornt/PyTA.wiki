@@ -33,9 +33,9 @@ df['RSI'] = pyta.RSI(data)<br/>
 df['VWAP'] = pyta.VWAP(data)<br/>
 
 # Technical Indicators
-In order to make this Python library as easy to use as possible and since TA-Lib has been used for financial analysis for so long, PyTA uses the same naming conventions and indicator placements as TA-Lib does.
+In order to make this Python library as easy to use as possible and since TA-Lib has been used for financial analysis for so long, PyTA uses the same naming conventions and indicator placements as TA-Lib does. There is an additional group and indicators used for options trading as well.
 ## Indicator Groups
-There are seven different indicator groups:<br/>
+There are eight different indicator groups:<br/>
 * Overlap Studies (overlap_studies.py)
 * Momentum Indicators (momentum.py)
 * Volume Indicators (volume.py)
