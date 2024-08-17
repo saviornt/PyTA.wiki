@@ -43,6 +43,7 @@ There are seven different indicator groups:<br/>
 * Price Transform (price_transform.py)
 * Cycle Indicators (cycles.py)
 * Candle Patterns (patterns.py)
+* Option Indicators (options.py)
 
 ## Indicator Functions
 ### Overlap Studies
@@ -54,7 +55,7 @@ There are seven different indicator groups:<br/>
 * MA: Moving average using a specified method
 * MAMA: MESA Adaptive Moving Average
 * MAVP: Moving average with variable period
-* MIDPOINT: MidPoint over period
+* MIDPOINT: Midpoint over period
 * MIDPRICE: Midpoint Price over period
 * SAR: Parabolic SAR
 * SAREXT: Parabolic SAR - Extended
@@ -77,6 +78,8 @@ There are seven different indicator groups:<br/>
 ### Statistical Functions
 
 ### Candle Patterns
+
+### Options Indicators
 
 # Contributing
 
