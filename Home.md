@@ -1,0 +1,89 @@
+# Overview
+Please note that this Wiki is still in the process of being updated!
+## Introduction
+
+## Installation
+Install PyTA using the terminal command:<br/>
+`pip install git+https://github.com/saviornt/PyTA`
+
+# Getting Started
+## Basic Usage
+import pyta<br/>
+import pandas as pd<br/>
+import numpy as np<br/>
+<br/>
+dates = pd.date_range(start='2023-01-01', end='2023-01-31', freq='D')<br/>
+np.random.seed(42)
+
+data = {<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'Date': dates,<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'Open': np.random.uniform(100, 200, size=len(dates)),<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'High': np.random.uniform(200, 250, size=len(dates)),<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'Low': np.random.uniform(80, 100, size=len(dates)),<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'Close': np.random.uniform(100, 200, size=len(dates)),<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'Volume': np.random.randint(1000, 5000, size=len(dates))<br/>
+}<br/>
+<br/>
+df = pd.DataFrame(data)<br/>
+<br/>
+df.set_index('Date', inplace=True)<br/>
+<br/>
+df['EMA'] = pyta.EMA(data)<br/>
+df['RSI'] = pyta.RSI(data)<br/>
+df['VWAP'] = pyta.VWAP(data)<br/>
+
+# Technical Indicators
+In order to make this Python library as easy to use as possible and since TA-Lib has been used for financial analysis for so long, PyTA uses the same naming conventions and indicator placements as TA-Lib does.
+## Indicator Groups
+There are seven different indicator groups:<br/>
+* Overlap Studies (overlap_studies.py)
+* Momentum Indicators (momentum.py)
+* Volume Indicators (volume.py)
+* Volatility Indicators (volatility.py)
+* Price Transform (price_transform.py)
+* Cycle Indicators (cycles.py)
+* Candle Patterns (patterns.py)
+
+## Indicator Functions
+### Overlap Studies
+* BBANDS: Bollinger Bands
+* DEMA: Double Exponential Moving Average
+* EMA: Exponential Moving Average
+* HT_TRENDLINE: Hilbert Transform - Instantaneous Trendline
+* KAMA: Kaufman Adaptive Moving Average
+* MA: Moving average using a specified method
+* MAMA: MESA Adaptive Moving Average
+* MAVP: Moving average with variable period
+* MIDPOINT: MidPoint over period
+* MIDPRICE: Midpoint Price over period
+* SAR: Parabolic SAR
+* SAREXT: Parabolic SAR - Extended
+* SMA: Simple Moving Average
+* T3: Triple Exponential Moving Average (T3)
+* TEMA: Triple Exponential Moving Average
+* TRIMA: Triangular Moving Average
+* WMA: Weighted Moving Average
+
+### Momentum Indicators
+
+### Volume Indicators
+
+### Cycle Indicators
+
+### Price Transform
+
+### Volatility Indicators
+
+### Statistical Functions
+
+### Candle Patterns
+
+# Contributing
+
+# Troubleshooting
+
+# Changelog
+
+# License
+
+# Contact
