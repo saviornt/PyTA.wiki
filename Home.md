@@ -34,6 +34,7 @@ df['VWAP'] = pyta.VWAP(data)<br/>
 
 # Technical Indicators
 In order to make this Python library as easy to use as possible and since TA-Lib has been used for financial analysis for so long, PyTA uses the same naming conventions and indicator placements as TA-Lib does. There is an additional group and indicators used for options trading as well.
+
 ## Indicator Groups
 There are eight different indicator groups:<br/>
 * Overlap Studies (overlap_studies.py)
@@ -66,20 +67,87 @@ There are eight different indicator groups:<br/>
 * WMA: Weighted Moving Average
 
 ### Momentum Indicators
+* ADX: 
+* ADXR: 
+* APO: 
+* AROON: 
+* AROONOSC: 
+* BOP: 
+* CCI: 
+* CMO: 
+* COP: 
+* DX: 
+* MACD: 
+* MACDEXT: 
+* MACDFIX: 
+* MFI: 
+* MINUS_DI: 
+* MINUS_DM: 
+* MOM: 
+* PLUS_DI: 
+* PLUS_DM: 
+* PPO: 
+* ROC: 
+* ROCP: 
+* ROCR: 
+* ROCR100: 
+* RSI: 
+* STOCH: 
+* STOCHRSI: 
+* TRIX: 
+* ULTOSC: 
+* WILLR: 
 
 ### Volume Indicators
+* AD: 
+* ADL: 
+* ADOSC: 
+* OBV: 
+* VWAP: 
 
 ### Cycle Indicators
+* HT_DCPERIOD: 
+* HT_DCPHASE: 
+* HT_PHASOR: 
+* HT_SINE: 
+* HT_TRENDMODE: 
 
 ### Price Transform
+* AVGPRICE: 
+* MEDPRICE: 
+* PP: 
+* TYPPRICE: 
+* WCLPRICE: 
 
 ### Volatility Indicators
+* ATR: 
+* NATR: 
+* TRANGE: 
 
 ### Statistical Functions
-
-### Candle Patterns
+* BETA: 
+* CORREL: 
+* LINEARREG: 
+* LINEARREG_ANGLE: 
+* LINEARREG_INTERCEPT: 
+* LINEARREG_SLOPE: 
+* STDDEV: 
+* TSF: 
+* VAR: 
 
 ### Options Indicators
+* DELTA: 
+* GAMMA: 
+* HV: 
+* IVBINOMIAL: 
+* IVBLACKSCHOLES: 
+* PCR: 
+* RHO: 
+* THETA: 
+* VEGA: 
+* VS: 
+
+### Candle Patterns
 
 # Contributing
 
