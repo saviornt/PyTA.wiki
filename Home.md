@@ -37,14 +37,14 @@ In order to make this Python library as easy to use as possible and since TA-Lib
 
 ## Indicator Groups
 There are eight different indicator groups:<br/>
-* Overlap Studies (overlap_studies.py)
-* Momentum Indicators (momentum.py)
-* Volume Indicators (volume.py)
-* Volatility Indicators (volatility.py)
-* Price Transform (price_transform.py)
-* Cycle Indicators (cycles.py)
-* Option Indicators (options.py)
-* Candle Patterns (patterns.py)
+* [Overlap Studies (overlap_studies.py)](https://github.com/saviornt/PyTA/wiki#overlap-studies)
+* [Momentum Indicators (momentum.py)](https://github.com/saviornt/PyTA/wiki#momentum-indicators)
+* [Volume Indicators (volume.py)](https://github.com/saviornt/PyTA/wiki#volume-indicators)
+* [Volatility Indicators (volatility.py)](https://github.com/saviornt/PyTA/wiki#volatility-indicators)
+* [Price Transform (price_transform.py)](https://github.com/saviornt/PyTA/wiki#price-transform)
+* [Cycle Indicators (cycles.py)](https://github.com/saviornt/PyTA/wiki#cycle-indicators)
+* [Option Indicators (options.py)](https://github.com/saviornt/PyTA/wiki#option-indicators)
+* [Candle Patterns (patterns.py)](https://github.com/saviornt/PyTA/wiki#candle-patterns)
 
 ## Indicator Functions
 ### Overlap Studies
