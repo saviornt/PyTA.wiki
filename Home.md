@@ -43,7 +43,7 @@ There are eight different indicator groups:<br/>
 * [Volatility Indicators (volatility.py)](https://github.com/saviornt/PyTA/wiki#volatility-indicators)
 * [Price Transform (price_transform.py)](https://github.com/saviornt/PyTA/wiki#price-transform)
 * [Cycle Indicators (cycles.py)](https://github.com/saviornt/PyTA/wiki#cycle-indicators)
-* [Option Indicators (options.py)](https://github.com/saviornt/PyTA/wiki#option-indicators)
+* [Option Indicators (options.py)](https://github.com/saviornt/PyTA/wiki#options-indicators)
 * [Candle Patterns (patterns.py)](https://github.com/saviornt/PyTA/wiki#candle-patterns)
 
 ## Indicator Functions
