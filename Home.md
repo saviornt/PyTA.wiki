@@ -99,53 +99,53 @@ There are eight different indicator groups:<br/>
 * WILLR: 
 
 ### Volume Indicators
-* AD: 
-* ADL: 
-* ADOSC: 
-* OBV: 
-* VWAP: 
+* AD: Chaikin A/D Line
+* ADL: Accumulation/Distribution Line
+* ADOSC: Chaikin A/D Oscillator
+* OBV: On-Balance Volume
+* VWAP: Volume Weighted Average Price
 
 ### Cycle Indicators
-* HT_DCPERIOD: 
-* HT_DCPHASE: 
-* HT_PHASOR: 
-* HT_SINE: 
-* HT_TRENDMODE: 
+* HT_DCPERIOD: Hilbert Transform Dominant Cycle Period
+* HT_DCPHASE: Hilbert Transform Dominate Cycle Phase
+* HT_PHASOR: Hilbert Transform Phasor
+* HT_SINE: Hilbert Transform Sine
+* HT_TRENDMODE: Hilbert Transform Trend Mode
 
 ### Price Transform
-* AVGPRICE: 
-* MEDPRICE: 
-* PP: 
-* TYPPRICE: 
-* WCLPRICE: 
+* AVGPRICE: Average Price
+* MEDPRICE: Median Price
+* PP: Pivot Points
+* TYPPRICE: Typical Price
+* WCLPRICE: Weighted Close Price
 
 ### Volatility Indicators
-* ATR: 
-* NATR: 
-* TRANGE: 
+* ATR: Average True Range
+* NATR: Normalized Average True Range
+* TRANGE: True Range
 
 ### Statistical Functions
-* BETA: 
-* CORREL: 
-* LINEARREG: 
-* LINEARREG_ANGLE: 
-* LINEARREG_INTERCEPT: 
-* LINEARREG_SLOPE: 
-* STDDEV: 
-* TSF: 
-* VAR: 
+* BETA: Beta
+* CORREL: Pearson's Correlation Coefficient (r)
+* LINEARREG: Linear Regression
+* LINEARREG_ANGLE: Linear Regression Angle
+* LINEARREG_INTERCEPT: Linear Regression Intercept
+* LINEARREG_SLOPE: Linear Regression Slope
+* STDDEV: Standard Deviation
+* TSF: Time Series Forecast
+* VAR: Variance
 
 ### Options Indicators
-* DELTA: 
-* GAMMA: 
-* HV: 
-* IVBINOMIAL: 
-* IVBLACKSCHOLES: 
-* PCR: 
-* RHO: 
-* THETA: 
-* VEGA: 
-* VS: 
+* DELTA: Delta
+* GAMMA: Gamma
+* HV: Historical Volatility
+* IVBINOMIAL: Implied Volatility using the Binomial model
+* IVBLACKSCHOLES: Implied Volatility using the Black-Scholes model
+* PCR: Put-Call Ratio
+* RHO: Rho
+* THETA: Theta
+* VEGA: Vega
+* VS: Volatility Skew
 
 ### Candle Patterns
 * CDL2CROWS: 
